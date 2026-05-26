@@ -62,11 +62,14 @@ export const api = {
   systemGraphIntelligence: (limit = 4) => request(`/products/system-graph-intelligence/mine?limit=${limit}`),
   sellerProducts: () => request('/products/mine'),
   createProduct: (formData) => request('/products', { method: 'POST', body: formData }),
+  updateProductDescription: (id, description) =>
+    request(`/products/${id}`, { method: 'PATCH', body: JSON.stringify({ description }) }),
   deleteProduct: (id) => request(`/products/${id}`, { method: 'DELETE' }),
   orders: () => request('/orders/mine'),
   adminSummary: () => request('/admin/summary'),
   adminDeleteUser: (id) => request(`/admin/users/${id}`, { method: 'DELETE' }),
   placeOrder: (payload) => request('/orders', { method: 'POST', body: JSON.stringify(payload) }),
+  cancelOrder: (id) => request(`/orders/${id}/cancel`, { method: 'PATCH' }),
   updateOrderStatus: (id, status) =>
     request(`/orders/${id}/status`, { method: 'PATCH', body: JSON.stringify({ status }) })
 };

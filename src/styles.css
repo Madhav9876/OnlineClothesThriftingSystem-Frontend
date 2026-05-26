@@ -1337,6 +1337,28 @@ label {
   font-weight: 700;
 }
 
+.listing-description {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.listing-edit-form {
+  display: grid;
+  gap: 10px;
+}
+
+.listing-edit-form textarea {
+  min-height: 86px;
+}
+
+.inline-actions {
+  display: flex !important;
+  flex-wrap: wrap;
+  gap: 8px !important;
+}
+
 .mini-chips {
   display: flex !important;
   flex-wrap: wrap;
@@ -1387,6 +1409,12 @@ label {
   color: white;
   background: #b23939;
   border-color: #b23939;
+}
+
+.muted-cell {
+  color: var(--muted);
+  font-weight: 800;
+  white-space: nowrap;
 }
 
 .table-wrap {
