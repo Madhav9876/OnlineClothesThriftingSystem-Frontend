@@ -1,4 +1,5 @@
 import { Filter, Search } from 'lucide-react';
+import React from 'react';
 import { ProductCard } from '../../components/ProductCard.jsx';
 import { Select } from '../../components/Select.jsx';
 import { colors, genders, sizes, types } from '../../constants.js';

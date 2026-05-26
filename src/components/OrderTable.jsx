@@ -1,3 +1,4 @@
+import React from 'react';
 import { orderStatuses } from '../constants.js';
 import { getOrderPricing } from '../utils/pricing.js';
 

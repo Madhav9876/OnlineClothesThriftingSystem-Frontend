@@ -1,4 +1,5 @@
 import { ShoppingBag, Store, UserRound } from 'lucide-react';
+import React from 'react';
 
 export function Hero({ user, onDashboard, onShop }) {
   return (

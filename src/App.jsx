@@ -1,5 +1,5 @@
 import { UserRound } from 'lucide-react';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { api, clearSession, getSession, saveSession } from './api.js';
 import { Footer } from './components/Footer.jsx';
 import { Header } from './components/Header.jsx';

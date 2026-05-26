@@ -1,5 +1,5 @@
 import { ShoppingCart, Truck } from 'lucide-react';
-import { useState } from 'react';
+import React, { useState } from 'react';
 import { assetUrl } from '../api.js';
 import { money } from '../utils/pricing.js';
 

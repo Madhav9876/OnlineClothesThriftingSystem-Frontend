@@ -1,4 +1,5 @@
 import { Leaf, LogOut, ShoppingCart } from 'lucide-react';
+import React from 'react';
 
 export function Header({ user, cartCount, onAdmin, onCart, onDashboard, onLogout, onShop }) {
   return (

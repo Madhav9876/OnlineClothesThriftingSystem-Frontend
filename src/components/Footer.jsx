@@ -1,4 +1,5 @@
 import { Leaf } from 'lucide-react';
+import React from 'react';
 
 export function Footer({ user, onAdmin, onCart, onDashboard, onShop }) {
   return (

@@ -1,4 +1,5 @@
 import { ClipboardList, PackageCheck, Store, UserRound } from 'lucide-react';
+import React from 'react';
 import { OrderTable } from '../../components/OrderTable.jsx';
 import { Stat } from '../../components/Stat.jsx';
 

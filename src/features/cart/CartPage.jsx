@@ -1,5 +1,5 @@
 import { CreditCard, MapPin, ShoppingBag, Trash2 } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { assetUrl } from '../../api.js';
 import { paymentMethods } from '../../constants.js';
 import { getCartPricing, getItemDeliveryCharge } from '../../utils/pricing.js';
