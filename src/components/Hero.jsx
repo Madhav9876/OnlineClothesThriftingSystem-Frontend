@@ -9,7 +9,7 @@ export function Hero({ user, onDashboard, onShop }) {
         <h2>Give great clothes another life.</h2>
         <p>
           Online Clothes Thrifting System connects buyers looking for affordable style with sellers listing clean, quality pre-loved clothing
-          across Kathmandu, Pokhara, Lalitpur and beyond.
+          across Kathmandu, Pokhara, bhairahawa,Lalitpur and beyond.
         </p>
         <div className="hero-actions">
           {user?.role !== 'seller' && user?.role !== 'admin' ? (
